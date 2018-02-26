@@ -1,0 +1,1 @@
+* page.php  ជាbody នៃList Post
